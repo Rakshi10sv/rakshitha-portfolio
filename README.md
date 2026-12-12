@@ -1,27 +1,57 @@
-# Rakshitha S V — developer portfolio
 
-Dependency-free static website (HTML, CSS, JavaScript). No build step or npm packages. The preferred React stack was not used because package registry access was unavailable in the build environment.
+# Rakshitha S V — Personal Portfolio
 
-## Run locally (Windows)
-Extract the ZIP, open the folder in VS Code, then run `python -m http.server 8000` in its terminal. Visit http://localhost:8000. Alternatively use VS Code Live Server.
+### Aspiring AI/ML Engineer | Python Developer | Generative AI Enthusiast
 
-## Contact delivery (required before publishing)
-1. Create a Formspree account at https://formspree.io and create a form.
-2. Configure and verify the destination email (your resume email is already used for the mailto link).
-3. Copy the endpoint `https://formspree.io/f/FORM_ID` into `formEndpoint` in `data.js`.
-4. Enable provider spam filtering and CAPTCHA if available for your account. The site includes a honeypot and browser validation, but provider-side controls are necessary for abuse prevention.
-5. Submit a real test message on the deployed site and confirm receipt in your inbox. No success is displayed unless the provider returns an HTTP success status. Until configured, the form explicitly reports that it cannot send.
+Welcome to my personal developer portfolio — a digital representation of my technical journey, research, projects and professional growth.
 
-## Update content
-- `data.js`: skills, learning roadmap, projects, project URLs, education, experience and certificates. Move skills from learning to verified only after practical use. Add HTTPS repo/demo URLs to enable buttons. Project visuals are conceptual diagrams, not screenshots.
-- `assets/profile.webp`: replace with your photograph (same filename or edit index.html).
-- `assets/resume.pdf`: replace with the latest PDF. The original supplied PDF includes phone number and an older GitHub URL; review before public deployment.
-- `index.html`: headline, biography, social links, email and SEO metadata.
-- `styles.css`: theme and responsive layout.
+## 🌐 Live Portfolio
 
-## Deploy
-Vercel: upload the folder to a new GitHub repository, import it at https://vercel.com/new, select Other framework, leave build command empty and use the repository root as output (or default static settings). Deploy and copy the assigned URL.
-Netlify: visit https://app.netlify.com/drop and drag the extracted folder containing index.html into the drop area. Copy the assigned URL. Configure Formspree before deployment and retest after updates.
+[Explore My Portfolio](https://rakshitha-portfolio-two.vercel.app/)
 
-## Verification
-Local HTTP and JavaScript syntax checks are possible without dependencies. Browser interaction, external social links, mobile rendering and real email delivery require a browser/network and configured account. No public deployment was performed. RAG implementation details and individual research contribution remain to be confirmed; no repository or demo URLs were invented.
+## 👩‍💻 About Me
+
+I am a final-year Computer Science and Engineering undergraduate at Sathyabama Institute of Science and Technology, focused on building intelligent, scalable and user-centric software solutions.
+
+My interests span Artificial Intelligence, Machine Learning, Generative AI, Large Language Models and Full-Stack Development.
+
+## 🚀 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Generative AI & LLM Applications
+- Python & Backend Development
+- Full-Stack Development
+- Intelligent Optimization & Research
+
+## ⚡ Portfolio Highlights
+
+- Technical projects and academic research
+- Professional experience and technical skills
+- Certifications and achievements
+- Interactive and responsive user interface
+- Resume and professional contact information
+
+## 🛠️ Built With
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+## 📈 Continuous Growth
+
+This portfolio is a continuously evolving space where I document my learning, showcase my projects and demonstrate the practical application of emerging technologies.
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakshithasv/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rakshi10sv)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://rakshitha-portfolio-two.vercel.app/)
+
+---
+
+**Learning continuously. Building intentionally. Growing through innovation.**
+
+© 2026 Rakshitha S V
